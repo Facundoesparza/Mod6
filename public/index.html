@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Empleados</title>
+</head>
+<body>
+  <h1>Empleados</h1>
+
+  <form id="form">
+    <input type="hidden" id="id">
+    <input type="text" id="nombre" placeholder="Nombre" required>
+    <input type="text" id="apellido" placeholder="Apellido" required>
+    <input type="text" id="trabajo" placeholder="Trabajo" required>
+    <input type="number" id="edad" placeholder="Edad" required>
+    <input type="number" id="salario" placeholder="Salario" required>
+    <input type="email" id="mail" placeholder="Email" required>
+
+    <button type="submit" id="btn-guardar">Agregar</button>
+    <button type="button" id="btn-cancelar" style="display:none;">Cancelar</button>
+  </form>
+
+  <table border="1" style="margin-top:20px;">
+    <thead>
+      <tr>
+        <th>ID</th>
+        <th>Nombre</th>
+        <th>Apellido</th>
+        <th>Trabajo</th>
+        <th>Edad</th>
+        <th>Salario</th>
+        <th>Email</th>
+        <th>Acciones</th>
+      </tr>
+    </thead>
+    <tbody id="tbody"></tbody>
+  </table>
+
+  <script src="empleados.js"></script>
+</body>
+</html>
